@@ -1,1 +1,2 @@
-Welcome to the wiki wiki!
+# にいなチャンネル非公式Wiki
+自由に編集してね！
