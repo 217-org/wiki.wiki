@@ -1,0 +1,1 @@
+※全ページで Edit mode は 「Markdown」 固定でお願いします。
